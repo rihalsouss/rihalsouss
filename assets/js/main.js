@@ -200,6 +200,16 @@
       link.rel = "noopener noreferrer";
       if (!number) link.title = "Configurez whatsappNumber dans assets/js/config.js";
     });
+    if (number && !document.querySelector(".floating-whatsapp")) {
+      var floating = document.createElement("a");
+      floating.className = "floating-whatsapp";
+      floating.href = "https://wa.me/" + number;
+      floating.target = "_blank";
+      floating.rel = "noopener noreferrer";
+      floating.setAttribute("aria-label", isArabic() ? "تواصل معنا عبر واتساب" : "Nous contacter sur WhatsApp");
+      floating.textContent = "WA";
+      document.body.appendChild(floating);
+    }
   }
   function setupCertification() {
     document.querySelectorAll("[data-onssa-badge]").forEach(function (badge) {
