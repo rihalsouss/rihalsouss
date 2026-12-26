@@ -1,0 +1,1 @@
+Placez ici les photos RIHAL SOUSS autorisées (de préférence WebP). Remplacez leurs URL dans assets/js/products.js et les images de couverture dans assets/css/style.css. Le logo officiel n’était pas présent dans les fichiers reçus ; placez-le ici et reliez-le dans les en-têtes sans modifier son fichier.
